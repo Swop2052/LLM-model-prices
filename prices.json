@@ -1,0 +1,6 @@
+{
+  "gpt-4.1-mini": {
+    "prompt": 0.0005,
+    "completion": 0.0015
+  }
+}
