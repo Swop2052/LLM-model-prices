@@ -2,5 +2,101 @@
   "gpt-4.1-mini": {
     "prompt": 0.0005,
     "completion": 0.0015
+  },
+  "gpt-4.1": {
+    "prompt": 0.0050,
+    "completion": 0.0150
+  },
+  "gpt-4.1-pro": {
+    "prompt": 0.0300,
+    "completion": 0.0600
+  },
+
+  "gpt-4o-mini": {
+    "prompt": 0.0006,
+    "completion": 0.0020
+  },
+  "gpt-4o": {
+    "prompt": 0.0050,
+    "completion": 0.0150
+  },
+
+  "o1-mini": {
+    "prompt": 0.0030,
+    "completion": 0.0080
+  },
+  "o1-preview": {
+    "prompt": 0.0150,
+    "completion": 0.0600
+  },
+
+  "deepseek-chat-standard": {
+    "prompt": 0.00014,
+    "completion": 0.00014
+  },
+  "deepseek-chat-discount": {
+    "prompt": 0.00008,
+    "completion": 0.00008
+  },
+  "deepseek-reasoner-standard": {
+    "prompt": 0.00014,
+    "completion": 0.00014
+  },
+  "deepseek-reasoner-discount": {
+    "prompt": 0.00008,
+    "completion": 0.00008
+  },
+
+  "claude-3-haiku": {
+    "prompt": 0.00025,
+    "completion": 0.00050
+  },
+  "claude-3-sonnet": {
+    "prompt": 0.00300,
+    "completion": 0.01500
+  },
+  "claude-3-opus": {
+    "prompt": 0.01500,
+    "completion": 0.07500
+  },
+
+  "gemini-1.5-flash": {
+    "prompt": 0.00020,
+    "completion": 0.00040
+  },
+  "gemini-1.5-pro": {
+    "prompt": 0.00300,
+    "completion": 0.01000
+  },
+
+  "llama-3-8b": {
+    "prompt": 0.00005,
+    "completion": 0.00010
+  },
+  "llama-3-70b": {
+    "prompt": 0.0008,
+    "completion": 0.0016
+  },
+
+  "mistral-small": {
+    "prompt": 0.0002,
+    "completion": 0.0006
+  },
+  "mistral-medium": {
+    "prompt": 0.0020,
+    "completion": 0.0060
+  },
+  "mistral-large": {
+    "prompt": 0.0040,
+    "completion": 0.0120
+  },
+
+  "groq-llama3-70b": {
+    "prompt": 0.00059,
+    "completion": 0.00079
+  },
+  "groq-mixtral-8x7b": {
+    "prompt": 0.00027,
+    "completion": 0.00027
   }
 }
